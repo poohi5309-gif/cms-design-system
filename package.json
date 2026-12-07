@@ -1,0 +1,39 @@
+{
+  "name": "cms-design-system",
+  "version": "0.1.0",
+  "description": "A design system optimized for Content Management Systems and content-heavy interfaces",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "echo 'Build script placeholder'",
+    "dev": "echo 'Dev script placeholder'",
+    "lint": "echo 'Lint script placeholder'"
+  },
+  "keywords": [
+    "design-system",
+    "cms",
+    "ui",
+    "components",
+    "accessibility",
+    "react",
+    "tokens"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/cms-design-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/cms-design-system/issues"
+  },
+  "homepage": "https://github.com/your-username/cms-design-system#readme"
+}
